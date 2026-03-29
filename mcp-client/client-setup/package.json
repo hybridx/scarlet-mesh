@@ -14,7 +14,7 @@
   "description": "",
   "dependencies": {
     "@anthropic-ai/sdk": "^0.39.0",
-    "@modelcontextprotocol/sdk": "^1.10.2",
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "dotenv": "^16.5.0",
     "node-fetch": "^3.3.2"
   },
